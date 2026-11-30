@@ -1,0 +1,67 @@
+{
+  "case": "A0-P0",
+  "test_only": true,
+  "solver_requested": false,
+  "phase": "structural_build_timed_out",
+  "assembly_seconds": null,
+  "variables": null,
+  "constraints": null,
+  "integer_variables": null,
+  "solver_wall_seconds": null,
+  "incumbent": null,
+  "best_bound": null,
+  "actual_mip_gap": null,
+  "input_hashes": {
+    ".": {
+      "buses.csv": "6a46114f0ebd0829c96f81956904508b0d4c405ee4d4a4685f9f4a3c1d1b6116",
+      "lines.csv": "d6e7484898600e37bed53374a9aa2bc67c9e583ff576b85c2a311a86a4df09b2",
+      "generators-p_min_pu.csv": "49fd1a28b21f96ba8ce633ac199661bdb80a79e159aa76ead234f1c23a123f4e",
+      "generators-sfc.csv": "3a0839598e8a305a5272923206158289da903e3f7123655624570e31685fac8e",
+      "loads.csv": "85591e596a2bd8e4e4531f60f7248d11a001e7e0d84e5369ac11bac3f8620812",
+      "generators.csv": "8bcd6cccf291c994fd3cc4846e4f36bd4c4d10941fbd1908ae3e9f45d1e99033",
+      "carriers.csv": "5d7df80d1e024f69b077d7d96dba6132b48b8ceefea9e853217e6ac70aed8689",
+      "generators-p_max_pu.csv": "d611449e9fe81ab9b6444df4cd78511543258a1e75b722718d43a07fe8512115",
+      "links.csv": "ff5487a92eca53d81bbe8f90e339b4163dcf6583dd4214599f7ae965640038ef",
+      "storages.csv": "ed1d246011d84b6c97a35124294583256391c8bf87b2174523ef76b54f7e4d40"
+    },
+    "BPLE": {
+      "lines.csv": "3215ce1afa64f0ea01310c685a69cf6d8f64f7a015fb3f3252b3a84d14f8d3b6",
+      "carriers-fom.csv": "cf5cc1d982819dc4cbe680b7f29f183eafeb8bdf23b1eaf625e718a143d8bf11",
+      "loads-p_set.csv": "4c8668fbd53f62b99cc5c62b0c4852aeb7e37d43dc4d9ab27a577ea916489c2e",
+      "buses-reserve.csv": "71d8369e68d9a58673b23be34b01284952dbb6a2c64abd5c1066f86d0141a87a",
+      "carriers-capital_cost.csv": "28842e4f9454e6613e4a09e20350a4d08cdd02302784ccd238f3c81fecc8b723",
+      "constraints-max_capacity_2.csv": "950867181217c0c66bfdbadffd1e39ad66fea3c440d51f180134251f1e30313b",
+      "constraints-max_emission.csv": "1f2415b7879c514c73fbabe78ca80c7ab8d47d716c4f060a570468f768c64b97",
+      "constraints-min_capacity.csv": "171294f241245ce3f4c8c75e28638292d2640791cd173feb4bc83c82491517f1",
+      "generators.csv": "5a500a4a0ed2c04bc878bc66e6b9197545d7b81edcd387cf58f95bc3af9a8c14",
+      "carriers.csv": "3820a7f3d57bdc616a71da2d2f214ea96b6efdf61a9d1434b235862374529574",
+      "buses-downward_reserve.csv": "0fa06f3eec1058a14b1f11d4afde40d75dbf79d60ec905864678e58ec35e9119",
+      "generators-p_max_pu.csv": "8bf72b893dbd1e9570d363e362aeadbf778b59a8535602d2055eec512e6a1b50",
+      "links.csv": "0c6d3fa763e5fb9918b27d33f651013f5419ab9040d37c2e14349a0610b28a12",
+      "constraints.csv": "d9f6440ca6cae61ee615f9acb8b9962168f70dc78d2d2fdea0079c6e765fcd30",
+      "storages.csv": "710b0ac3f1d83f673253b0b60a4743a8ee497b26c5058d4cc801a58afdff1c0f",
+      "carriers-fuel_cost.csv": "b5bff9327d411cf7fcb258974c817c5b3b363a9fc69cf05bceffb8c4f94cb304"
+    },
+    "end_dates": {
+      "generators.csv": "57e106feff1d6bb80ea4f7bb0f5d1d372c63a6f439f19bf39e419674b5db51dd"
+    },
+    "policy_2030": {
+      "generators.csv": "f49c4544a86d0db29b3f0e605cdca970c5151f777bfa941ccb5d15d84419f8b4"
+    }
+  },
+  "contract_load_sha256": "2759649c00027cbbb55ff2c9a0c06a5517dc18db93abcfba9a94fe631796e2cd",
+  "horizon_hours": 8760,
+  "buses": 11,
+  "operation_periods": 1,
+  "demand_mwh": 610752464.9999999,
+  "peak_mw": 112145.42726059721,
+  "load_contract_max_abs_mw": 0.0,
+  "preprocessing_seconds": 8.05086587369442,
+  "peak_rss_mib": 767.9296875,
+  "required_boundary_states": 2514,
+  "boundary_sha256": null,
+  "external_wall_limit_seconds": 130,
+  "external_exit_code": 124,
+  "sampled_process_peak_rss_kib": 7844180,
+  "solver_called": false
+}

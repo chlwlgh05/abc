@@ -1,0 +1,343 @@
+base_MVA: 100
+basis_year: 2026
+clustered_uc:
+  cls_name_list:
+  - Generator
+  cluster_by:
+  - cluster_index
+  enabled: true
+  operation:
+    cluster_by:
+    - carrier
+    - p_nom
+    enabled: false
+  target_list:
+  - carrier
+  - p_nom
+clustering:
+  based_on_net_load_profiles: true
+  data_folders:
+  - research/IR/annual_uc/session5/5A_model_interface/phase2/p0_structural/input
+  - /home/work/ir-open/OPEN-V3/examples/IR/resources/scenarios/11BPLE
+  operation:
+    algorithm: kmedoids
+    base_year: 2026
+    clusters_num: 45
+    connected_length: 365
+    encoding: euc-kr
+    rank: 10
+    seed_dates: []
+    seed_from: ''
+    selected_snapshots: min_err_from_mean
+  planning:
+    algorithm: kmedoids
+    base_year: 2026
+    clusters_num: 10
+    connected_length: 1
+    encoding: euc-kr
+    rank: 5
+    seed_dates: []
+    seed_from: ''
+    selected_snapshots: min_err_from_mean
+    specific_dates: []
+conversion:
+  clustered:
+    activate: null
+    bus_grouping: null
+  common: null
+  conversion_carriers: []
+  excluded_units: []
+  scheduled: null
+  scheduled_conversion: false
+  transferable_states: null
+csv_folder_name: research/IR/annual_uc/session5/5A_model_interface/phase2/p0_structural/input
+discount_rate: 0.045
+drop_leap_day: true
+electricity:
+  LNG:
+    candidate: true
+    committable: true
+    p_nom: 800
+    start_date: 2026-01-01
+  battery-6h:
+    Const_min_capacity: min_capacity_BESS전국
+    candidate: true
+    capacity_factor: 1.0
+    e_head_min_pu: 0.1
+    efficiency_dispatch: 0.95
+    efficiency_store: 0.95
+    max_hours: 6
+    p_nom: 100
+    start_date: 2026-01-01
+  excluded_buses:
+    Generator: []
+    Line: []
+    Link: []
+    Storage:
+    - 제주
+  extendable_carriers:
+    Generator:
+    - LNG
+    Line: []
+    Link: []
+    Storage:
+    - battery-6h
+  max_branches: 2
+ignore_curtailment_price: false
+input:
+  scenarios:
+    BPLE: /home/work/ir-open/OPEN-V3/examples/IR/resources/scenarios/11BPLE
+    end_dates: /home/work/ir-open/OPEN-V3/examples/IR/resources/scenarios/end_dates
+    policy_2030: /home/work/ir-open/OPEN-V3/research/IR/uc48/policy_layer
+operation:
+  activate: true
+  curtail_target:
+  - solar
+  - onwind
+  - offwind-fixed
+  - offwind-floating
+  - hydro
+  - fuelcell
+  - others
+  - bioenergy
+  - marine
+  curtailment_ratio: 1
+  distribution_method: netload
+  hurdle_rate: null
+  ignore_min_up_down_time: false
+  ignore_screening: true
+  line_cap_name: s_nom_short_term
+  linearized_ramp_carriers: []
+  opt_window_length: 1
+  options:
+    activate_LMP: false
+    activate_SMP: false
+    benders_decomposition: false
+    capex_yearly_weighted_coeff: null
+    coff: 1
+    currency_unit: 1000000
+    diagnose: false
+    formulation: angles
+    generator_production_cost_resolution: quadratic
+    ignore_penalty_for_p_minus: false
+    ignore_penalty_for_reserve: true
+    ignore_penalty_for_state_of_generators: true
+    ignore_penalty_for_state_of_links: true
+    ignore_penalty_for_state_of_storages: false
+    k: 1
+    keep_files: false
+    linearized_branch_expansion: true
+    linearized_generators_expansion: true
+    linearized_generators_status: false
+    linearized_storages_expansion: true
+    linearized_storages_status: true
+    log_level: detailed
+    opex_yearly_weighted_coeff: null
+    overlap_behind: 0
+    overlap_front: 0
+    parallel: false
+    penalty_load: 14000000
+    penalty_price_co2: 150000
+    reserve:
+    - reserve
+    - downward_reserve
+    reset_step_start: false
+    skip_result_time_series_csv: false
+    solver_name: highs
+    solver_options:
+      mip_rel_gap: 0.005
+    storage_initial_state: null
+    symbolic_solver_labels: false
+    tee: true
+    termination_condition: 0.01
+  step_length: 8760
+  year_list:
+  - 2030
+planning:
+  activate: false
+  annualized_capex: true
+  availability_peak_months: []
+  bd_opt: regularization_form
+  bd_tolerance: 0.005
+  curtail_target:
+  - solar
+  - onwind
+  - offwind-fixed
+  - offwind-floating
+  - hydro
+  - fuelcell
+  - others
+  - bioenergy
+  - marine
+  curtailment_ratio: 1
+  decommission_threshold:
+    year_list: []
+  hurdle_rate: null
+  ignore_generators_cf_screening: true
+  ignore_min_up_down_time: false
+  ignore_screening: true
+  line_cap_name: s_nom_long_term
+  linearized_ramp_carriers: []
+  minimum_operation_until:
+    Generator:
+      LNG: 2040
+      LNG-chp: 2040
+      bioheavyoil: 2040
+      coal: 2040
+      marine: 2040
+      oil: 2040
+      others: 2040
+  opt_window_length: 1
+  options:
+    capacity_reserve:
+      2026: 128048
+      2030: 136817
+      2035: 151738
+    capex_yearly_weighted_coeff: null
+    construction_max_delay: 0
+    currency_unit: 1000000
+    diagnose: false
+    formulation: angles
+    generator_production_cost_resolution: linear
+    ignore_penalty_for_p_minus: true
+    ignore_penalty_for_reserve: true
+    installed_reserve_rate: 0
+    keep_files: false
+    linearized_branch_expansion: true
+    linearized_generators_expansion: true
+    linearized_generators_status: true
+    linearized_storages_expansion: true
+    linearized_storages_status: true
+    log_level: detailed
+    opex_yearly_weighted_coeff: null
+    parallel: false
+    penalty_load: 14000000
+    penalty_price_co2: 0
+    reserve:
+    - downward_reserve
+    - reserve
+    reset_step_start: true
+    retirement_compensation_scale_down: 1
+    scenario_method: sum
+    simplified_residual_value: false
+    solver_name: highs
+    solver_options: {}
+    storage_initial_state: half
+    symbolic_solver_labels: false
+    tee: true
+  rolling_horizon: false
+  run_integer_investment: false
+  save_clustered_operation_results: true
+  step_length: year
+  year_list: null
+plotting:
+  after_planning: false
+  carrier_grouper:
+    AC-154: 선로
+    AC-345: 선로
+    DC: 선로
+    H2 100: 무탄소
+    LNG: 가스
+    LNG-chp: 가스
+    PHS: 저장장치
+    battery-6h: 저장장치
+    bioenergy: 바이오에너지
+    bioheavyoil: 바이오에너지
+    coal: 석탄
+    coal-ammonia 50: 암모니아/수소 혼소
+    fuelcell: 연료전지
+    hydro: 수력
+    igcc: IGCC
+    marine: 해양
+    nuclear: 원자력
+    nuclear-smr: 원자력
+    offwind-fixed: 풍력
+    offwind-floating: 풍력
+    oil: 유류
+    onwind: 풍력
+    others: 기타
+    solar: 태양광
+  cluster_load_pattern:
+    target_years:
+    - 2030
+    - 2040
+  dispatch_stack_area:
+    day_selection: auto
+    target_years:
+    - 2030
+    - 2040
+  mix_stack_area_chart_car_list:
+  - 원자력
+  - 석탄
+  - 가스
+  - 암모니아/수소 혼소
+  - 유류
+  - 무탄소
+  - 태양광
+  - 풍력
+  - 수력
+  - 해양
+  - 연료전지
+  - 바이오에너지
+  - IGCC
+  - 기타
+  - 저장장치
+  tech_colors:
+    IGCC: '#826837'
+    가스: '#bcbdbf'
+    기타: '#cccccc'
+    무탄소: '#4caf50'
+    바이오에너지: '#c9b458'
+    석탄: '#909396'
+    선로: '#555555'
+    수력: '#298c81'
+    암모니아/수소 혼소: '#1e88e5'
+    연료전지: '#c251ae'
+    원자력: '#533f7d'
+    유류: '#8c4a3c'
+    저장장치: '#00b79c'
+    태양광: '#df9d32'
+    풍력: '#7e933f'
+    해양: '#2596be'
+scenario:
+  Generator:
+    Const_max_capacity_2:
+      fuelcell: max_capacity_2_fuelcell
+      offwind-fixed: max_capacity_2_wind
+      offwind-floating: max_capacity_2_wind
+      onwind: max_capacity_2_wind
+      solar: max_capacity_2_pv
+    Const_min_capacity:
+      fuelcell: min_capacity_fuelcell
+      offwind-fixed: min_capacity_wind
+      offwind-floating: min_capacity_wind
+      onwind: min_capacity_wind
+      solar: min_capacity_pv
+    Const_reserve:
+      H2 100: true
+      LNG: true
+      LNG-chp: true
+      bioheavyoil: true
+      coal: true
+      igcc: true
+      nuclear-smr: true
+      oil: true
+  Storage:
+    Const_reserve:
+      battery-6h: true
+scenario_layers:
+- BPLE
+- end_dates
+- policy_2030
+scenario_name: annual_a0_p0_development
+sector_coupling:
+  enabled: false
+send_email:
+  email_address: null
+  password: null
+snapshots:
+  end: 2031-01-01
+  inclusive: left
+  start: 2030-01-01
+year_list:
+- 2030

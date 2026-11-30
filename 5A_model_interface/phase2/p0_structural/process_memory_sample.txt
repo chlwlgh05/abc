@@ -1,0 +1,3 @@
+VmSize:	 8028492 kB
+VmHWM:	 7844180 kB
+VmRSS:	 7844180 kB

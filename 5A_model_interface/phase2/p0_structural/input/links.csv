@@ -1,0 +1,6 @@
+name,bus0,bus1,carrier,p_nom,p_max_pu,p_min_pu,start_date,nb_0,length,committable,Const_reserve
+제주육지 1연계선,전남,제주,DC,300,0.5,0,,1,,,TRUE
+제주육지 2연계선,전남,제주,DC,250,1,0,,1,,,TRUE
+제주육지 3연계선,전남,제주,DC,200,1,-1,2024-07-01,1,96,,TRUE
+북당진-고덕 HVDC 1단계,충남,서울,DC-500,1500,1,0,2020-12-01,1,34.2,FALSE,
+북당진-고덕 HVDC 2단계,충남,서울,DC-500,1500,1,0,2024-05-01,1,34.2,FALSE,

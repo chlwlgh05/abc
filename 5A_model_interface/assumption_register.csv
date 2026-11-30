@@ -1,0 +1,9 @@
+﻿assumption_id,parameter_ids,assumption,scope,status,sensitivity,hold_condition
+A01,W2,50:50 regional weighting and 0.050170 MW move from 충북 to 대구경북,A0 existing 6 GW,ASSUMPTION,yes,A1 requires local operating assets and connection
+A02,W3,Yearless weather/profile template,A0 model source,PROXY,yes,A1 needs weather and observed dispatch/curtailment
+A03,T2 T3,C1 -5%p and C2/C3 normal ramp ×1.25,48h replay / candidate sensitivity,ASSUMPTION,yes,No real retrofit claim
+A04,E1,"B-M1 6h, η=.95 per direction, 10–100% and 55% endpoints",48h replay,ASSUMPTION,yes,Not implemented as annual resets
+A05,D2,L5 two-day required schedule with full recovery,48h replay,ASSUMPTION,yes,No annual daily repetition or empirical claim
+A06,T44 T9 T37 T21,Candidate figures lack primary evidence,Excluded from inputs,UNRESOLVED,yes,"Only after source cohort, scope and units are verified"
+A07,B1,Historical two-day periodic endpoints,48h replay,ASSUMPTION,yes,No annual cyclic or terminal value approved
+A08,C_coal C_LNG CO2_coal CO2_LNG,Stored model coefficients for Legacy reproducibility,A0 only under an approved release,UNRESOLVED,yes,Do not infer source currency/price year and empirical emission basis
